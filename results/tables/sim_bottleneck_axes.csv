@@ -1,0 +1,19 @@
+scope,axis,unmet_share
+internal,Data governance,0.28440987487318226
+internal,Identity/access,0.0
+internal,Risk/impact,0.0
+internal,Transparency,0.0
+internal,Oversight,0.28102806898884003
+internal,Security,0.28508623605005073
+clinical,Data governance,0.8321451717433571
+clinical,Identity/access,0.813350615683733
+clinical,Risk/impact,0.8101101749837978
+clinical,Transparency,0.0
+clinical,Oversight,0.8068697342838627
+clinical,Security,0.8023331173039533
+cross-sector,Data governance,0.996
+cross-sector,Identity/access,0.992
+cross-sector,Risk/impact,0.992
+cross-sector,Transparency,0.846
+cross-sector,Oversight,0.988
+cross-sector,Security,0.994

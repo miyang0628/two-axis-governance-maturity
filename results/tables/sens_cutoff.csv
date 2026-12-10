@@ -1,0 +1,16 @@
+cutoff_offset,scope,masked_rate
+-0.5,internal,0.42733333333333334
+-0.5,clinical,0.4053333333333333
+-0.5,cross-sector,0.028
+-0.25,internal,0.348
+-0.25,clinical,0.24133333333333334
+-0.25,cross-sector,0.006
+0.0,internal,0.23366666666666666
+0.0,clinical,0.12733333333333333
+0.0,cross-sector,0.006
+0.25,internal,0.11633333333333333
+0.25,clinical,0.037333333333333336
+0.25,cross-sector,0.0
+0.5,internal,0.036333333333333336
+0.5,clinical,0.006666666666666667
+0.5,cross-sector,0.0

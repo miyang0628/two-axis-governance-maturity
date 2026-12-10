@@ -1,0 +1,6 @@
+breach_type,share_2024,primary_axis,axis_label,rationale
+Hacking/IT incident,0.81,A6,Security/safety/incident response,Technical compromise of systems; failure of security controls and incident response
+Unauthorized access/disclosure,0.12,A2,Identity/access/authorization,Access by a party without authorization; failure of access control and authorization
+Theft,0.03,A6,Security/safety/incident response,Physical or device theft; failure of security safeguards
+Improper disposal,0.01,A1,Data governance/classification,Records not handled per retention/disposal rules; data-governance failure
+Loss,0.03,A1,Data governance/classification,Records lost in handling; data-governance and custody failure

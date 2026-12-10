@@ -1,0 +1,7 @@
+metric,value
+auc_single_scale,0.7662
+auc_two_axis,0.7625
+breach_rate_overall,0.1498
+breach_rate_admitted_single,0.0684
+breach_rate_admitted_two_axis,0.0426
+relative_risk_reduction,0.3775

@@ -1,0 +1,6 @@
+metric,value
+n_organizations,5000.0
+seed,20261210.0
+spearman_scope_capability_rho,-0.015
+spearman_p_value,0.2902
+overall_gate_pass_rate,0.3146
